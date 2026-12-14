@@ -8,7 +8,15 @@
 
 
 ## Tabulation
+<img width="531" height="816" alt="image" src="https://github.com/user-attachments/assets/069b80f6-8004-4a9f-ba64-c42b4004bc36" />
+<img width="493" height="557" alt="image" src="https://github.com/user-attachments/assets/74d1cbf8-11b4-4448-bb38-3ed41ebd58bf" />
 
-## attach semilog graph
+
+## graph
+<img width="730" height="533" alt="image" src="https://github.com/user-attachments/assets/f88f6a6d-6f12-4ec9-9ffa-6f92e6d0203f" />
+<img width="762" height="382" alt="image" src="https://github.com/user-attachments/assets/462f626a-eaf4-4099-ac10-f42963cf1dff" />
+
 
 ## result
+<img width="935" height="502" alt="image" src="https://github.com/user-attachments/assets/8cc26b24-689e-4fb8-a4bc-7fd7ac80b5f1" />
+
